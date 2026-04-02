@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Takip Et (LÜDFEN) </title>
+
+<!-- Konfeti -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: url('https://media.tenor.com/2roX3uxz_68AAAAC/nyan-cat.gif') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+    font-family: Arial;
+}
+
+/* Rengarenk yazı */
+h1 {
+    font-size: 60px;
+    font-weight: bold;
+    background: linear-gradient(90deg, red, yellow, lime, cyan, blue, magenta);
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: renk 3s linear infinite;
+}
+
+/* Renk animasyonu */
+@keyframes renk {
+    0% {filter: hue-rotate(0deg);}
+    100% {filter: hue-rotate(360deg);}
+}
+
+/* Buton */
+button {
+    margin-top: 30px;
+    padding: 15px 35px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    background: #E1306C;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: #c72b5c;
+}
+</style>
+
+</head>
+<body>
+
+<h1>LÜTFEN TAKİP ET.</h1>
+
+<button onclick="git()">LÜTFEN TAKİP ET 😍 </button>
+
+<script>
+// Sayfa açılınca konfeti
+window.onload = function() {
+    confetti({
+        particleCount: 200,
+        spread: 120,
+        origin: { y: 0.6 }
+    });
+}
+
+// Instagram yönlendirme
+function git() {
+    window.open("https://www.instagram.com/zuaresmc3/", "_blank");
+}
+</script>
+
+</body>
+</html>
